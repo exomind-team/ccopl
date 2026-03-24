@@ -40,13 +40,35 @@ CCOPL 的答案：让代码对个人和劳动者免费，让商业组织付费�
 
 ---
 
-## 五大特性
+## 四大特性
 
 1. **贡献者集体所有制** — 著作权归所有贡献者集体共有，不被任何单一主体独占
 2. **认知主权保护** — 用户的思维数据（笔记、对话、行为日志）不可被收集、训练模型、出售或用于画像
 3. **弱传染性** — 修改本软件的源代码必须开源；但仅通过 API/接口调用的应用无需开源
 4. **商业授权机制** — 个人劳动者、劳动者所有组织、非营利组织免费；其他商业组织须获书面授权
-5. **教育优惠** — 教育机构和在校学生可申请认证后享受优惠
+
+---
+
+## 与现有许可证的对比 / Comparison with Existing Licenses
+
+我们调研了 12 个类似许可证（CNPL、ACSL、PPL、HL3、SSPL、BSL、FSL 等），CCOPL 的核心独特性如下：
+
+| 特性 | CCOPL | CNPL | ACSL | PPL | HL3 | SSPL |
+|------|:---:|:---:|:---:|:---:|:---:|:---:|
+| 贡献者集体著作权 | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| 认知主权保护 | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| 弱传染性 | ✅ | ✅ | ❌ | ✅ | ❌ | ✅（极强） |
+| 商业授权差异化 | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
+
+CCOPL 拥有两个**全球首创**条款：**认知主权保护**（第三条）与**贡献者集体著作权**（第六条）。在所有已知开源许可证中，尚无其他许可证同时具备这两项特性。
+
+### 参考许可证 / References
+
+- CNPL (Cooperative Non-Violent Public License): https://thufie.lain.haus/NPL.html
+- ACSL (Anti-Capitalist Software License): https://anticapitalist.software/
+- PPL (Peer Production License): https://wiki.p2pfoundation.net/Peer_Production_License
+- HL3 (Hippocratic License 3.0): https://firstdonoharm.dev/
+- Ethical Source Movement: https://ethicalsource.dev/
 
 ---
 
@@ -123,13 +145,35 @@ CCOPL's answer: free for individuals and workers, paid for commercial organizati
 
 ---
 
-## Five Key Features
+## Four Key Features
 
 1. **Contributors' Collective Ownership** — Copyright is collectively held by all contributors; no single entity can monopolize it
 2. **Cognitive Sovereignty Protection** — Users' cognitive data (notes, conversations, behavior logs) cannot be collected, used for model training, sold, or used for profiling
 3. **Weak Copyleft** — Modifications to the source code must be open-sourced; applications that merely call via API/interface need not be
 4. **Commercial Licensing Mechanism** — Free for individual workers, worker-owned organizations, and non-profits; other commercial organizations must obtain written authorization
-5. **Educational Discount** — Educational institutions and enrolled students may apply for discounted access after identity verification
+
+---
+
+## Comparison with Existing Licenses
+
+We surveyed 12 similar licenses (CNPL, ACSL, PPL, HL3, SSPL, BSL, FSL, etc.). CCOPL's core differentiators:
+
+| Feature | CCOPL | CNPL | ACSL | PPL | HL3 | SSPL |
+|---------|:---:|:---:|:---:|:---:|:---:|:---:|
+| Contributors' Collective Copyright | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Cognitive Sovereignty Protection | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Weak Copyleft | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ (very strong) |
+| Differentiated Commercial Licensing | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
+
+CCOPL introduces two **world-first** provisions: **Cognitive Sovereignty Protection** (Article 3) and **Contributors' Collective Copyright** (Article 6). No other known open-source license combines both.
+
+### References
+
+- CNPL (Cooperative Non-Violent Public License): https://thufie.lain.haus/NPL.html
+- ACSL (Anti-Capitalist Software License): https://anticapitalist.software/
+- PPL (Peer Production License): https://wiki.p2pfoundation.net/Peer_Production_License
+- HL3 (Hippocratic License 3.0): https://firstdonoharm.dev/
+- Ethical Source Movement: https://ethicalsource.dev/
 
 ---
 

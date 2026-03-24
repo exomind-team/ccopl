@@ -5,8 +5,6 @@ Copyright (c) 2026 the Copyright Holders' Collective
 Based on the Cooperative Non-Violent Public License (CNPL, https://thufie.lain.haus/NPL.html),
 with Cognitive Sovereignty provisions.
 
-This License was initiated by ExoMind (https://github.com/exomind-team/exomind).
-
 This License is published in both Chinese and English.
 Both versions have equal legal force.
 In case of ambiguity, the Chinese version shall prevail.
@@ -134,22 +132,15 @@ ARTICLE 4. COMMERCIAL USE
     (b) Worker-Owned Organizations (as defined in 1.5);
     (c) Non-profit organizations.
 
-4.2 Educational institutions and enrolled students may apply
-    for quota-based discounted access to the Software's
-    commercial features upon identity verification.
-    Discount rates, quotas, and verification procedures
-    are determined and published by the copyright holders
-    based on the Collective's revenue conditions.
-
-4.3 Other commercial organizations must obtain a written
+4.2 Other commercial organizations must obtain a written
     commercial license from the copyright holders.
 
-4.4 The portions of any product or service that contain code
+4.3 The portions of any product or service that contain code
     from this Software must be open-sourced under this License.
     Portions of the product or service that do not contain code
     from this Software are not subject to this requirement.
 
-4.5 The copyright holders reserve the right to provide commercial
+4.4 The copyright holders reserve the right to provide commercial
     hosting services, premium features, and technical support based
     on the Software. Pricing and terms for such services are
     determined by the copyright holders. This provision exists to
@@ -215,5 +206,5 @@ ARTICLE 8. LICENSE VERSIONING
 
 The Copyright Holders' Collective reserves the right to publish
 new versions of this License. New versions will be announced in
-the official CCOPL repository (https://github.com/exomind-team/ccopl).
-Users may choose to comply with this version or any subsequent version.
+the official repository of the adopting project. Users may choose
+to comply with this version or any subsequent version.
