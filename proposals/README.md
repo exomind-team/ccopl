@@ -22,6 +22,14 @@
   - 可直接复制到 GitHub PR 描述的草稿
   - 用于提交只包含讨论材料的 `discussion PR`
 
+- `2026-03-30-ccopl-1.1-license-draft-zh.md`
+  - `CCOPL-1.1` 中文候选文本
+  - 供讨论正式条文时直接审阅
+
+- `2026-03-30-ccopl-1.1-license-draft.md`
+  - `CCOPL-1.1` 英文候选文本
+  - 用于与中文稿并行校对
+
 ## 建议流程
 
 建议按以下顺序推进：
